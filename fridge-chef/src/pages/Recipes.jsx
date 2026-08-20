@@ -1,4 +1,4 @@
-import { useLocation, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import { useState } from "react";
 
 const recipes = [
@@ -6,16 +6,16 @@ const recipes = [
     id: 1,
     name: "Chicken Tomato Pasta",
     image:
-      "https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?auto=format&fit=crop&w=800&q=80",
+       "https://loremflickr.com/800/600/chicken,vegetables?lock=4",
     time: "30 min",
     difficulty: "Easy",
     ingredients: ["Chicken", "Tomato", "Pasta", "Garlic", "Onion"],
     instructions: [
       "Cook the pasta according to the package instructions.",
-      "Heat olive oil in a pan and cook the chicken until golden.",
+      "Heat olive oil and cook the chicken until golden.",
       "Add garlic, onion, and tomato and cook until soft.",
       "Add the cooked pasta and mix everything together.",
-      "Serve hot and enjoy your Chicken Tomato Pasta! 🍝",
+      "Serve hot and enjoy! 🍝",
     ],
   },
 
@@ -46,7 +46,7 @@ const recipes = [
     ingredients: ["Tomato", "Pasta", "Cheese", "Garlic"],
     instructions: [
       "Cook the pasta until tender.",
-      "Sauté the garlic.",
+      "Saute the garlic.",
       "Add tomatoes and cook until soft.",
       "Mix the pasta with the tomato sauce.",
       "Top with cheese and serve. 🍝",
@@ -115,7 +115,7 @@ const recipes = [
     instructions: [
       "Cook the pasta.",
       "Cook the chicken until golden.",
-      "Sauté garlic and add milk.",
+      "Saute garlic and add milk.",
       "Add cheese and stir until creamy.",
       "Mix everything together and serve. 🍝",
     ],
@@ -182,7 +182,7 @@ const recipes = [
     ingredients: ["Shrimp", "Rice", "Garlic", "Butter", "Lemon"],
     instructions: [
       "Cook the rice.",
-      "Melt butter and sauté garlic.",
+      "Melt butter and saute garlic.",
       "Add shrimp and cook until pink.",
       "Add lemon juice.",
       "Serve over rice. 🍤",
@@ -702,11 +702,730 @@ const recipes = [
       "Add cheese and serve. 🧀",
     ],
   },
+
+  // 41
+  {
+    id: 41,
+    name: "Chicken Avocado Salad",
+    image:
+      "https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&fit=crop&w=800&q=80",
+    time: "20 min",
+    difficulty: "Easy",
+    ingredients: ["Chicken", "Avocado", "Tomato", "Cucumber"],
+    instructions: [
+      "Cook the chicken.",
+      "Cut the vegetables.",
+      "Slice the avocado.",
+      "Mix everything together.",
+      "Serve fresh. 🥑",
+    ],
+  },
+
+  // 42
+  {
+    id: 42,
+    name: "Chicken Garlic Rice",
+    image:
+      "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80",
+    time: "30 min",
+    difficulty: "Easy",
+    ingredients: ["Chicken", "Rice", "Garlic", "Butter"],
+    instructions: [
+      "Cook the rice.",
+      "Cook the chicken.",
+      "Saute garlic in butter.",
+      "Mix chicken with rice.",
+      "Serve hot. 🍚",
+    ],
+  },
+
+  // 43
+  {
+    id: 43,
+    name: "Cheese Tomato Toast",
+    image:
+      "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80",
+    time: "10 min",
+    difficulty: "Easy",
+    ingredients: ["Bread", "Tomato", "Cheese"],
+    instructions: [
+      "Toast the bread.",
+      "Slice the tomato.",
+      "Add tomato to the bread.",
+      "Top with cheese.",
+      "Toast until cheese melts. 🍅",
+    ],
+  },
+
+  // 44
+  {
+    id: 44,
+    name: "Egg Cheese Sandwich",
+    image:
+      "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=80",
+    time: "15 min",
+    difficulty: "Easy",
+    ingredients: ["Egg", "Cheese", "Bread", "Tomato"],
+    instructions: [
+      "Cook the egg.",
+      "Toast the bread.",
+      "Add cheese and tomato.",
+      "Place the egg inside.",
+      "Serve warm. 🥪",
+    ],
+  },
+
+  // 45
+  {
+    id: 45,
+    name: "Creamy Garlic Chicken",
+    image:
+      "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=800&q=80",
+    time: "30 min",
+    difficulty: "Medium",
+    ingredients: ["Chicken", "Milk", "Garlic", "Butter", "Cheese"],
+    instructions: [
+      "Cut the chicken.",
+      "Cook chicken in butter.",
+      "Add garlic.",
+      "Add milk and cheese.",
+      "Simmer and serve. 🍗",
+    ],
+  },
+
+  // 46
+  {
+    id: 46,
+    name: "Chicken Broccoli Rice",
+    image:
+      "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80",
+    time: "30 min",
+    difficulty: "Easy",
+    ingredients: ["Chicken", "Broccoli", "Rice", "Carrot"],
+    instructions: [
+      "Cook the rice.",
+      "Cook the chicken.",
+      "Steam the broccoli.",
+      "Add carrot.",
+      "Mix everything together. 🥦",
+    ],
+  },
+
+  // 47
+  {
+    id: 47,
+    name: "Tuna Pasta",
+    image:
+      "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=800&q=80",
+    time: "20 min",
+    difficulty: "Easy",
+    ingredients: ["Pasta", "Tomato", "Cheese", "Lemon"],
+    instructions: [
+      "Cook the pasta.",
+      "Prepare the tomato sauce.",
+      "Add lemon juice.",
+      "Mix with pasta.",
+      "Add cheese and serve. 🍝",
+    ],
+  },
+
+  // 48
+  {
+    id: 48,
+    name: "Vegetable Egg Rice",
+    image:
+      "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=80",
+    time: "20 min",
+    difficulty: "Easy",
+    ingredients: ["Rice", "Egg", "Carrot", "Corn", "Peas"],
+    instructions: [
+      "Cook the rice.",
+      "Cook the vegetables.",
+      "Add the rice.",
+      "Add the egg.",
+      "Mix everything together. 🍚",
+    ],
+  },
+
+  // 49
+  {
+    id: 49,
+    name: "Chicken Tomato Rice",
+    image:
+      "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80",
+    time: "30 min",
+    difficulty: "Easy",
+    ingredients: ["Chicken", "Tomato", "Rice", "Onion"],
+    instructions: [
+      "Cook the rice.",
+      "Cook the chicken.",
+      "Add onion and tomato.",
+      "Mix with rice.",
+      "Serve hot. 🍅",
+    ],
+  },
+
+  // 50
+  {
+    id: 50,
+    name: "Mushroom Cheese Toast",
+    image:
+      "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80",
+    time: "15 min",
+    difficulty: "Easy",
+    ingredients: ["Bread", "Mushroom", "Cheese", "Butter"],
+    instructions: [
+      "Toast the bread.",
+      "Cook mushrooms in butter.",
+      "Add mushrooms to bread.",
+      "Top with cheese.",
+      "Bake until golden. 🍄",
+    ],
+  },
+
+  // 51
+  {
+    id: 51,
+    name: "Chicken Potato Skillet",
+    image:
+      "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=800&q=80",
+    time: "35 min",
+    difficulty: "Medium",
+    ingredients: ["Chicken", "Potato", "Onion", "Garlic"],
+    instructions: [
+      "Cut the chicken and potatoes.",
+      "Cook the chicken.",
+      "Add potatoes.",
+      "Add onion and garlic.",
+      "Cook until tender. 🥔",
+    ],
+  },
+
+  // 52
+  {
+    id: 52,
+    name: "Avocado Egg Salad",
+    image:
+      "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
+    time: "15 min",
+    difficulty: "Easy",
+    ingredients: ["Avocado", "Egg", "Tomato", "Cucumber"],
+    instructions: [
+      "Boil the eggs.",
+      "Cut the vegetables.",
+      "Slice the avocado.",
+      "Mix everything together.",
+      "Serve fresh. 🥑",
+    ],
+  },
+
+  // 53
+  {
+    id: 53,
+    name: "Beef Tomato Rice",
+    image:
+      "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80",
+    time: "30 min",
+    difficulty: "Medium",
+    ingredients: ["Beef", "Tomato", "Rice", "Onion"],
+    instructions: [
+      "Cook the rice.",
+      "Cut the beef.",
+      "Cook beef with onion.",
+      "Add tomato.",
+      "Serve over rice. 🥩",
+    ],
+  },
+
+  // 54
+  {
+    id: 54,
+    name: "Chicken Cheese Sandwich",
+    image:
+      "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80",
+    time: "20 min",
+    difficulty: "Easy",
+    ingredients: ["Chicken", "Cheese", "Bread", "Tomato"],
+    instructions: [
+      "Cook the chicken.",
+      "Toast the bread.",
+      "Add chicken and tomato.",
+      "Add cheese.",
+      "Toast until golden. 🥪",
+    ],
+  },
+
+  // 55
+  {
+    id: 55,
+    name: "Garlic Mushroom Rice",
+    image:
+      "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80",
+    time: "25 min",
+    difficulty: "Easy",
+    ingredients: ["Rice", "Mushroom", "Garlic", "Butter"],
+    instructions: [
+      "Cook the rice.",
+      "Melt butter.",
+      "Cook mushrooms with garlic.",
+      "Add the rice.",
+      "Mix and serve. 🍄",
+    ],
+  },
+
+  // 56
+  {
+    id: 56,
+    name: "Chicken Lemon Salad",
+    image:
+      "https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&fit=crop&w=800&q=80",
+    time: "20 min",
+    difficulty: "Easy",
+    ingredients: ["Chicken", "Lemon", "Cucumber", "Tomato"],
+    instructions: [
+      "Cook the chicken.",
+      "Cut the vegetables.",
+      "Add lemon juice.",
+      "Mix everything together.",
+      "Serve fresh. 🍋",
+    ],
+  },
+
+  // 57
+  {
+    id: 57,
+    name: "Cheesy Potato Wedges",
+    image:
+      "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=800&q=80",
+    time: "35 min",
+    difficulty: "Easy",
+    ingredients: ["Potato", "Cheese", "Butter"],
+    instructions: [
+      "Cut potatoes into wedges.",
+      "Bake until golden.",
+      "Add butter.",
+      "Top with cheese.",
+      "Bake until melted. 🧀",
+    ],
+  },
+
+  // 58
+  {
+    id: 58,
+    name: "Shrimp Garlic Pasta",
+    image:
+      "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=800&q=80",
+    time: "25 min",
+    difficulty: "Easy",
+    ingredients: ["Shrimp", "Pasta", "Garlic", "Butter"],
+    instructions: [
+      "Cook the pasta.",
+      "Melt butter.",
+      "Add garlic.",
+      "Cook shrimp.",
+      "Mix everything together. 🍤",
+    ],
+  },
+
+  // 59
+  {
+    id: 59,
+    name: "Chicken Spinach Pasta",
+    image:
+      "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=800&q=80",
+    time: "30 min",
+    difficulty: "Medium",
+    ingredients: ["Chicken", "Pasta", "Spinach", "Cheese"],
+    instructions: [
+      "Cook the pasta.",
+      "Cook the chicken.",
+      "Add spinach.",
+      "Add cheese.",
+      "Mix with pasta and serve. 🍝",
+    ],
+  },
+
+  // 60
+  {
+    id: 60,
+    name: "Vegetable Cheese Omelette",
+    image:
+      "https://images.unsplash.com/photo-1510693206972-df098062cb71?auto=format&fit=crop&w=800&q=80",
+    time: "15 min",
+    difficulty: "Easy",
+    ingredients: ["Egg", "Cheese", "Tomato", "Bell Pepper"],
+    instructions: [
+      "Beat the eggs.",
+      "Chop the vegetables.",
+      "Cook the vegetables.",
+      "Add the eggs.",
+      "Add cheese and fold. 🍳",
+    ],
+  },
+
+  // 61
+  {
+    id: 61,
+    name: "Chicken Avocado Wrap",
+    image:
+      "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=800&q=80",
+    time: "20 min",
+    difficulty: "Easy",
+    ingredients: ["Chicken", "Avocado", "Tortilla", "Tomato"],
+    instructions: [
+      "Cook the chicken.",
+      "Mash the avocado.",
+      "Warm the tortilla.",
+      "Add chicken and tomato.",
+      "Roll and serve. 🌯",
+    ],
+  },
+
+  // 62
+  {
+    id: 62,
+    name: "Beef Cheese Wrap",
+    image:
+      "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=800&q=80",
+    time: "25 min",
+    difficulty: "Medium",
+    ingredients: ["Beef", "Cheese", "Tortilla", "Onion"],
+    instructions: [
+      "Cook the beef.",
+      "Cook the onion.",
+      "Warm the tortilla.",
+      "Add beef and cheese.",
+      "Roll and serve. 🌯",
+    ],
+  },
+
+  // 63
+  {
+    id: 63,
+    name: "Salmon Avocado Salad",
+    image:
+      "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=80",
+    time: "25 min",
+    difficulty: "Medium",
+    ingredients: ["Salmon", "Avocado", "Cucumber", "Lemon"],
+    instructions: [
+      "Cook the salmon.",
+      "Cut the vegetables.",
+      "Slice the avocado.",
+      "Add lemon juice.",
+      "Mix and serve. 🐟",
+    ],
+  },
+
+  // 64
+  {
+    id: 64,
+    name: "Creamy Chicken Rice",
+    image:
+      "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80",
+    time: "30 min",
+    difficulty: "Medium",
+    ingredients: ["Chicken", "Rice", "Milk", "Cheese"],
+    instructions: [
+      "Cook the rice.",
+      "Cook the chicken.",
+      "Add milk.",
+      "Add cheese.",
+      "Mix with rice and serve. 🍚",
+    ],
+  },
+
+  // 65
+  {
+    id: 65,
+    name: "Tomato Cheese Pasta",
+    image:
+      "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80",
+    time: "20 min",
+    difficulty: "Easy",
+    ingredients: ["Tomato", "Pasta", "Cheese", "Onion"],
+    instructions: [
+      "Cook the pasta.",
+      "Cook onion and tomato.",
+      "Add cheese.",
+      "Mix with pasta.",
+      "Serve hot. 🍝",
+    ],
+  },
+
+  // 66
+  {
+    id: 66,
+    name: "Chicken Corn Bowl",
+    image:
+      "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80",
+    time: "25 min",
+    difficulty: "Easy",
+    ingredients: ["Chicken", "Corn", "Rice", "Avocado"],
+    instructions: [
+      "Cook the rice.",
+      "Cook the chicken.",
+      "Add corn.",
+      "Cut the avocado.",
+      "Place everything in a bowl. 🌽",
+    ],
+  },
+
+  // 67
+  {
+    id: 67,
+    name: "Vegetable Rice Bowl",
+    image:
+      "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80",
+    time: "20 min",
+    difficulty: "Easy",
+    ingredients: ["Rice", "Carrot", "Broccoli", "Corn"],
+    instructions: [
+      "Cook the rice.",
+      "Cook the vegetables.",
+      "Add rice.",
+      "Mix everything.",
+      "Serve warm. 🥦",
+    ],
+  },
+
+  // 68
+  {
+    id: 68,
+    name: "Garlic Butter Chicken",
+    image:
+      "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=800&q=80",
+    time: "25 min",
+    difficulty: "Easy",
+    ingredients: ["Chicken", "Garlic", "Butter", "Parsley"],
+    instructions: [
+      "Cut the chicken.",
+      "Melt butter.",
+      "Add garlic.",
+      "Cook chicken until golden.",
+      "Garnish with parsley. 🍗",
+    ],
+  },
+
+  // 69
+  {
+    id: 69,
+    name: "Egg Avocado Toast",
+    image:
+      "https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?auto=format&fit=crop&w=800&q=80",
+    time: "10 min",
+    difficulty: "Easy",
+    ingredients: ["Egg", "Avocado", "Bread", "Lemon"],
+    instructions: [
+      "Toast the bread.",
+      "Mash the avocado.",
+      "Cook the egg.",
+      "Spread avocado on toast.",
+      "Add the egg. 🥑",
+    ],
+  },
+
+  // 70
+  {
+    id: 70,
+    name: "Beef Vegetable Bowl",
+    image:
+      "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80",
+    time: "30 min",
+    difficulty: "Medium",
+    ingredients: ["Beef", "Carrot", "Bell Pepper", "Rice"],
+    instructions: [
+      "Cook the rice.",
+      "Slice the beef.",
+      "Cook beef with vegetables.",
+      "Add carrot and bell pepper.",
+      "Serve over rice. 🥩",
+    ],
+  },
+
+  // 71
+  {
+    id: 71,
+    name: "Chicken Tomato Wrap",
+    image:
+      "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=800&q=80",
+    time: "20 min",
+    difficulty: "Easy",
+    ingredients: ["Chicken", "Tomato", "Tortilla", "Cheese"],
+    instructions: [
+      "Cook the chicken.",
+      "Chop the tomato.",
+      "Warm the tortilla.",
+      "Add chicken, tomato and cheese.",
+      "Roll and serve. 🌯",
+    ],
+  },
+
+  // 72
+  {
+    id: 72,
+    name: "Mushroom Garlic Pasta",
+    image:
+      "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80",
+    time: "25 min",
+    difficulty: "Easy",
+    ingredients: ["Pasta", "Mushroom", "Garlic", "Butter"],
+    instructions: [
+      "Cook the pasta.",
+      "Melt butter.",
+      "Cook mushrooms with garlic.",
+      "Add pasta.",
+      "Mix and serve. 🍄",
+    ],
+  },
+
+  // 73
+  {
+    id: 73,
+    name: "Chicken Peas Rice",
+    image:
+      "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80",
+    time: "30 min",
+    difficulty: "Easy",
+    ingredients: ["Chicken", "Rice", "Peas", "Carrot"],
+    instructions: [
+      "Cook the rice.",
+      "Cook the chicken.",
+      "Add peas.",
+      "Add carrot.",
+      "Mix everything together. 🍚",
+    ],
+  },
+
+  // 74
+  {
+    id: 74,
+    name: "Cheesy Chicken Wrap",
+    image:
+      "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=800&q=80",
+    time: "20 min",
+    difficulty: "Easy",
+    ingredients: ["Chicken", "Cheese", "Tortilla", "Bell Pepper"],
+    instructions: [
+      "Cook the chicken.",
+      "Cook the bell pepper.",
+      "Warm the tortilla.",
+      "Add chicken, pepper and cheese.",
+      "Roll and serve. 🧀",
+    ],
+  },
+
+  // 75
+  {
+    id: 75,
+    name: "Lemon Garlic Shrimp",
+    image:
+      "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=800&q=80",
+    time: "20 min",
+    difficulty: "Easy",
+    ingredients: ["Shrimp", "Lemon", "Garlic", "Butter"],
+    instructions: [
+      "Melt the butter.",
+      "Add garlic.",
+      "Cook shrimp until pink.",
+      "Add lemon juice.",
+      "Serve hot. 🍤",
+    ],
+  },
+
+  // 76
+  {
+    id: 76,
+    name: "Vegetable Cheese Rice",
+    image:
+      "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80",
+    time: "25 min",
+    difficulty: "Easy",
+    ingredients: ["Rice", "Cheese", "Corn", "Peas", "Carrot"],
+    instructions: [
+      "Cook the rice.",
+      "Cook the vegetables.",
+      "Add rice.",
+      "Add cheese.",
+      "Mix and serve. 🧀",
+    ],
+  },
+
+  // 77
+  {
+    id: 77,
+    name: "Chicken Mushroom Rice",
+    image:
+      "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80",
+    time: "30 min",
+    difficulty: "Medium",
+    ingredients: ["Chicken", "Mushroom", "Rice", "Garlic"],
+    instructions: [
+      "Cook the rice.",
+      "Cook the chicken.",
+      "Add mushrooms.",
+      "Add garlic.",
+      "Mix everything together. 🍄",
+    ],
+  },
+
+  // 78
+  {
+    id: 78,
+    name: "Fresh Avocado Salad",
+    image:
+      "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
+    time: "10 min",
+    difficulty: "Easy",
+    ingredients: ["Avocado", "Tomato", "Cucumber", "Lemon"],
+    instructions: [
+      "Wash the vegetables.",
+      "Cut tomato and cucumber.",
+      "Slice avocado.",
+      "Add lemon juice.",
+      "Mix and serve fresh. 🥑",
+    ],
+  },
+
+  // 79
+  {
+    id: 79,
+    name: "Beef Garlic Pasta",
+    image:
+      "https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=800&q=80",
+    time: "30 min",
+    difficulty: "Medium",
+    ingredients: ["Beef", "Pasta", "Garlic", "Onion"],
+    instructions: [
+      "Cook the pasta.",
+      "Slice the beef.",
+      "Cook beef with onion.",
+      "Add garlic.",
+      "Mix with pasta and serve. 🍝",
+    ],
+  },
+
+  // 80
+  {
+    id: 80,
+    name: "Chicken Garden Salad",
+    image:
+      "https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&fit=crop&w=800&q=80",
+    time: "20 min",
+    difficulty: "Easy",
+    ingredients: ["Chicken", "Tomato", "Cucumber", "Carrot", "Avocado"],
+    instructions: [
+      "Cook the chicken.",
+      "Wash all vegetables.",
+      "Cut tomato, cucumber and carrot.",
+      "Add sliced avocado.",
+      "Mix everything together and serve. 🥗",
+    ],
+  },
 ];
 
 const Recipes = () => {
   const navigate = useNavigate();
-  const location = useLocation();
 
   const savedIngredients = localStorage.getItem("selectedIngredients");
 
@@ -718,8 +1437,7 @@ const Recipes = () => {
     localStorage.getItem("savedRecipes") || "[]"
   );
 
-  const [bookmarkedRecipes, setBookmarkedRecipes] =
-    useState(savedRecipes);
+  const [bookmarkedRecipes, setBookmarkedRecipes] = useState(savedRecipes);
 
   const toggleBookmark = (recipe) => {
     const isSaved = bookmarkedRecipes.some(
@@ -770,12 +1488,15 @@ const Recipes = () => {
             };
           })
           .filter((recipe) => recipe.availableCount > 0)
-          .sort((a, b) => b.availableCount - a.availableCount);
+          .sort(
+            (a, b) => b.availableCount - a.availableCount
+          );
 
   return (
     <section className="min-h-screen bg-[#F8FAF5] py-12">
       <div className="max-w-7xl mx-auto px-6">
 
+        {/* Header */}
         <div className="text-center mb-10">
           <p className="text-green-600 font-semibold text-lg mb-2">
             FridgeChef
@@ -790,6 +1511,7 @@ const Recipes = () => {
           </p>
         </div>
 
+        {/* Ingredients */}
         <div className="bg-white rounded-2xl shadow-sm p-5 mb-10">
           <h2 className="text-lg font-semibold text-gray-800 mb-3">
             Your Ingredients
@@ -813,6 +1535,7 @@ const Recipes = () => {
           </div>
         </div>
 
+        {/* Results title */}
         <div className="mb-6">
           <h2 className="text-2xl font-bold text-gray-900">
             Recommended Recipes
@@ -823,9 +1546,13 @@ const Recipes = () => {
           </p>
         </div>
 
+        {/* No recipes */}
         {filteredRecipes.length === 0 ? (
           <div className="bg-white rounded-2xl p-10 text-center shadow-sm">
-            <div className="text-5xl mb-4">😔</div>
+
+            <div className="text-5xl mb-4">
+              😔
+            </div>
 
             <h3 className="text-2xl font-bold text-gray-800 mb-2">
               No recipes found
@@ -841,33 +1568,43 @@ const Recipes = () => {
             >
               Choose Ingredients
             </button>
+
           </div>
         ) : (
+
+          /* Recipes Grid */
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+
             {filteredRecipes.map((recipe) => {
+
               const bookmarked = isBookmarked(recipe.id);
 
-              const missingIngredients = recipe.ingredients.filter(
-                (ingredient) =>
-                  !selectedIngredients.some(
-                    (selected) =>
-                      selected.name?.toLowerCase() ===
-                      ingredient.toLowerCase()
-                  )
-              );
+              const missingIngredients =
+                recipe.ingredients.filter(
+                  (ingredient) =>
+                    !selectedIngredients.some(
+                      (selected) =>
+                        selected.name?.toLowerCase() ===
+                        ingredient.toLowerCase()
+                    )
+                );
 
               return (
                 <div
                   key={recipe.id}
                   className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group"
                 >
+
+                  {/* Image */}
                   <div className="h-56 overflow-hidden relative">
+
                     <img
                       src={recipe.image}
                       alt={recipe.name}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
 
+                    {/* Bookmark */}
                     <button
                       onClick={() => toggleBookmark(recipe)}
                       className={`absolute top-4 right-4 w-11 h-11 rounded-full flex items-center justify-center shadow-md transition-all duration-200 ${
@@ -884,7 +1621,11 @@ const Recipes = () => {
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         viewBox="0 0 24 24"
-                        fill={bookmarked ? "currentColor" : "none"}
+                        fill={
+                          bookmarked
+                            ? "currentColor"
+                            : "none"
+                        }
                         stroke="currentColor"
                         strokeWidth="2"
                         className="w-5 h-5"
@@ -896,15 +1637,20 @@ const Recipes = () => {
                         />
                       </svg>
                     </button>
+
                   </div>
 
+                  {/* Card Content */}
                   <div className="p-5">
+
                     <h3 className="text-xl font-bold text-gray-900 mb-2">
                       {recipe.name}
                     </h3>
 
+                    {/* Available ingredients */}
                     {selectedIngredients.length > 0 && (
                       <div className="mb-4">
+
                         <p className="text-sm font-semibold text-green-600 mb-1">
                           🟢 {recipe.availableCount}/
                           {recipe.ingredients.length} ingredients available
@@ -918,18 +1664,22 @@ const Recipes = () => {
                             </span>
                           </p>
                         )}
+
                       </div>
                     )}
 
+                    {/* Ingredients */}
                     <p className="text-gray-500 text-sm mb-4">
                       {recipe.ingredients.join(", ")}
                     </p>
 
+                    {/* Time & Difficulty */}
                     <div className="flex items-center gap-4 text-sm text-gray-500 mb-5">
                       <span>⏱️ {recipe.time}</span>
                       <span>👨‍🍳 {recipe.difficulty}</span>
                     </div>
 
+                    {/* View Recipe */}
                     <button
                       onClick={() =>
                         navigate("/recipe-details", {
@@ -940,10 +1690,12 @@ const Recipes = () => {
                     >
                       View Recipe →
                     </button>
+
                   </div>
                 </div>
               );
             })}
+
           </div>
         )}
 
