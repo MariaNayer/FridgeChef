@@ -13,12 +13,12 @@ const Footer = () => {
           </h2>
         </div>
 
-        <ul className="flex gap-8 my-8 md:my-0">
+        {/* <ul className="flex gap-8 my-8 md:my-0">
           <li className="hover:text-green-400 cursor-pointer">Home</li>
           <li className="hover:text-green-400 cursor-pointer">Recipes</li>
           <li className="hover:text-green-400 cursor-pointer">Categories</li>
           <li className="hover:text-green-400 cursor-pointer">About</li>
-        </ul>
+        </ul> */}
 
       </div>
 

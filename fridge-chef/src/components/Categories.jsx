@@ -50,10 +50,10 @@ const Categories = () => {
           <h2 className="text-3xl font-bold">
             Popular Categories
           </h2>
-
+{/* 
           <button className="text-green-600 font-semibold">
             View All →
-          </button>
+          </button> */}
 
         </div>
 

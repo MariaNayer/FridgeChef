@@ -79,10 +79,10 @@ const Navbar = () => {
 
           <li>
             <button
-              onClick={() => navigate("/favorites")}
+              onClick={() => navigate("/Saved")}
               className="hover:text-green-600 transition"
             >
-              Favorites
+             Saved
             </button>
           </li>
 

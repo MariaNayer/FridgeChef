@@ -10,6 +10,7 @@ import CookingMode from "./pages/CookingMode";
 import MyFridge from "./pages/MyFridge";
 import FoodWasteSaver from "./pages/FoodWasteSaver";
 import HowItWorks from "./pages/HowItWorks";
+import Saved from "./pages/Saved";
 const App = () => {
   return (
     <Routes>
@@ -24,6 +25,8 @@ const App = () => {
       <Route path="/recipes" element={<Recipes />} />
 
       <Route path="/recipe-details" element={<RecipeDetails />} />
+
+      <Route path="/saved" element={<Saved />} />
 
       <Route path="/shopping-list" element={<ShoppingList />} />
 

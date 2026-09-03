@@ -129,8 +129,8 @@ const FindIngredients = () => {
                 key={item.name}
                 onClick={() => handleIngredientClick(item)}
                 className={`flex items-center gap-3 rounded-2xl p-4 shadow-sm transition-all duration-300 border ${isSelected
-                    ? "bg-green-600 text-white border-green-600 shadow-lg"
-                    : "bg-white text-gray-800 border-gray-200 hover:bg-green-50 hover:border-green-500"
+                  ? "bg-green-600 text-white border-green-600 shadow-lg"
+                  : "bg-white text-gray-800 border-gray-200 hover:bg-green-50 hover:border-green-500"
                   }`}
               >
                 <span className="text-2xl">
@@ -165,16 +165,25 @@ const FindIngredients = () => {
             </p>
           ) : (
             <div className="flex flex-wrap gap-3">
-
               {selectedIngredients.map((item) => (
-                <button
+                <div
                   key={item.name}
-                  onClick={() => handleIngredientClick(item)}
-                  className="bg-green-600 text-white px-4 py-2 rounded-full hover:bg-green-700 transition"
+                  className="flex items-center gap-2 bg-green-600 text-white px-4 py-2 rounded-full"
                 >
-                  {item.icon} {item.name} ✕
-                </button>
+                  <span>
+                    {item.icon} {item.name}
+                  </span>
+
+                  <button
+                    type="button"
+                    onClick={() => handleIngredientClick(item)}
+                    className="w-6 h-6 flex items-center justify-center rounded-full bg-white text-green-700 font-bold hover:bg-gray-100 transition"
+                  >
+                    ×
+                  </button>
+                </div>
               ))}
+
 
             </div>
           )}
@@ -188,8 +197,8 @@ const FindIngredients = () => {
             onClick={handleFindRecipes}
             disabled={selectedIngredients.length === 0}
             className={`px-10 py-4 rounded-2xl text-lg font-semibold transition-all duration-300 shadow-lg ${selectedIngredients.length === 0
-                ? "bg-gray-300 text-gray-500 cursor-not-allowed"
-                : "bg-green-700 hover:bg-green-800 text-white"
+              ? "bg-gray-300 text-gray-500 cursor-not-allowed"
+              : "bg-green-700 hover:bg-green-800 text-white"
               }`}
           >
             Find Recipes →
